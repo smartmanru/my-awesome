@@ -637,7 +637,7 @@
 
 ## Python 
 
-- [davioc/incident-triage-engine](https://github.com/davioc/incident-triage-engine) - High-performance Python log parsing and telemetry utility optimized for fast incident triage and root-cause analysis.
+- [davioc/incident-triage-engine](https://github.com/davioc/incident-triage-engine) - Turns raw error logs into severity-graded incident reports: a FastAPI + LLM pipeline with mock, Ollama, or OpenAI modes, heuristic fallback with a named cause when the provider degrades, HTMX dashboar
 - [Horosheff/aphelia](https://github.com/Horosheff/aphelia) - Aphelia — Cursor plugin: vertical Reels 60–90s from any topic
 - [ShadowSlayer03/Post4U-Schedule-Social-Media-Posts](https://github.com/ShadowSlayer03/Post4U-Schedule-Social-Media-Posts) - An open-source self-hosted app to schedule and automatically post content to X (Twitter), Telegram, Reddit and Discord made with FastAPI and Reflex.
 - [exentriquesolutions/nip.io](https://github.com/exentriquesolutions/nip.io) - 
