@@ -1132,6 +1132,7 @@
 
 ## gaming 
 
+- [zidhuship/silvex](https://github.com/zidhuship/silvex) - A game launcher for Apple Silicon.
 - [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) - An open and lightweight modification to Windows, designed to optimise performance, privacy and usability.
 
 ## generative-ai 
@@ -1880,7 +1881,6 @@
 
 ## others 
 
-- [zidhuship/silvex](https://github.com/zidhuship/silvex) - A game launcher for Apple Silicon with 1080p presets, 60 Hz frame generation and steady sound
 - [HuhDept/WinRust](https://github.com/HuhDept/WinRust) - Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.
 - [unknownskl/greenlight](https://github.com/unknownskl/greenlight) - Greenlight is an open-source client for xCloud and Xbox home streaming made in Typescript.
 - [Horosheff/aphelia](https://github.com/Horosheff/aphelia) - Aphelia — Cursor plugin: vertical Reels 60–90s from any topic
