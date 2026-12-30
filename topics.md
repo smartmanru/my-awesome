@@ -1132,7 +1132,7 @@
 
 ## gaming 
 
-- [zidhuship/silvex](https://github.com/zidhuship/silvex) - A game launcher for Apple Silicon.
+- [zidhuship/silvex](https://github.com/zidhuship/silvex) - macOS game launcher for Apple Silicon, with its own open-source engine. Play the games you own on your Mac.
 - [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) - An open and lightweight modification to Windows, designed to optimise performance, privacy and usability.
 
 ## generative-ai 
@@ -1622,6 +1622,7 @@
 
 ## macos 
 
+- [zidhuship/silvex](https://github.com/zidhuship/silvex) - macOS game launcher for Apple Silicon, with its own open-source engine. Play the games you own on your Mac.
 - [webinstall/webi-installers](https://github.com/webinstall/webi-installers) - Primary and community-submitted packages for webinstall.dev
 - [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) - A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.
 - [openai/tart](https://github.com/openai/tart) - macOS and Linux VMs on Apple Silicon to use in CI and other automations
