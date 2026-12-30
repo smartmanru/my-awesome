@@ -947,7 +947,7 @@
 
 ## Swift 
 
-- [zidhuship/silvex](https://github.com/zidhuship/silvex) - A game launcher for Apple Silicon.
+- [zidhuship/silvex](https://github.com/zidhuship/silvex) - macOS game launcher for Apple Silicon, with its own open-source engine. Play the games you own on your Mac.
 - [openai/tart](https://github.com/openai/tart) - macOS and Linux VMs on Apple Silicon to use in CI and other automations
 - [SagerNet/sing-box-for-apple](https://github.com/SagerNet/sing-box-for-apple) - iOS/macOS/tvOS client for sing-box
 - [ohueter/autokbisw](https://github.com/ohueter/autokbisw) - Automatic keyboard input language switching for macOS.
